@@ -1,15 +1,23 @@
-# Hi, I'm Jitendra Kumar
+# Hey, I'm Jitendra Kumar
 
-Software engineer and passionate learner from India.
+**Building in AI. From somewhere in India.**
 
-## Focus
+I'm a software engineer interested in building products that solve real problems. I work across full-stack development, generative AI, and autonomous agents — turning ideas into things people can actually use.
 
-I explore the MERN stack, GenAI products, and agents for autonomous tasks.
+### What I'm working on
 
-## Collaboration
+- Building AI-powered products and intelligent agents.
+- Exploring LLMs, agentic workflows, and AI application architecture.
+- Shipping full-stack applications from backend systems to user interfaces.
 
-I'm interested in collaborating on products that solve real-life problems. Ask me about development and what's new in AI.
+### Tech I work with
 
-## Connect
+`TypeScript` · `JavaScript` · `Python` · `React` · `Next.js` · `Node.js` · `FastAPI` · `MongoDB`
+
+### Let's connect
 
 [LinkedIn](https://www.linkedin.com/in/jitendra-kumar-bunkar-547223232) · [Portfolio](https://jitendra-bunkar.netlify.app/)
+
+---
+
+*Always building. Always learning.*
